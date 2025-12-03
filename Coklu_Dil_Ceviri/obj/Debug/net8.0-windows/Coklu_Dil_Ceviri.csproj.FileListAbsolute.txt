@@ -1,0 +1,16 @@
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\bin\Debug\net8.0-windows\Coklu_Dil_Ceviri.exe
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\bin\Debug\net8.0-windows\Coklu_Dil_Ceviri.deps.json
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\bin\Debug\net8.0-windows\Coklu_Dil_Ceviri.runtimeconfig.json
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\bin\Debug\net8.0-windows\Coklu_Dil_Ceviri.dll
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\bin\Debug\net8.0-windows\Coklu_Dil_Ceviri.pdb
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\Coklu_Dil_Ceviri.Form1.resources
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\Coklu_Dil_Ceviri.csproj.GenerateResource.cache
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\Coklu_Dil_Ceviri.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\Coklu_Dil_Ceviri.AssemblyInfoInputs.cache
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\Coklu_Dil_Ceviri.AssemblyInfo.cs
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\Coklu_Dil_Ceviri.csproj.CoreCompileInputs.cache
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\Coklu_Dil_Ceviri.dll
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\refint\Coklu_Dil_Ceviri.dll
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\Coklu_Dil_Ceviri.pdb
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\Coklu_Dil_Ceviri.genruntimeconfig.cache
+C:\Users\baray\Desktop\ntp_lesson\Coklu_Dil_Ceviri\Coklu_Dil_Ceviri\obj\Debug\net8.0-windows\ref\Coklu_Dil_Ceviri.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Coklu_Dil_Ceviri/1.0.0": {
+        "runtime": {
+          "Coklu_Dil_Ceviri.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Coklu_Dil_Ceviri/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
